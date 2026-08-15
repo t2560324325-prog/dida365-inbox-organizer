@@ -1,0 +1,13 @@
+# 凭证与敏感信息
+token.json
+.dida365/
+*.token
+.env
+.env.*
+
+# 备份文件
+*.bak
+
+# Python
+__pycache__/
+*.pyc
